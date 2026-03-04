@@ -14,7 +14,7 @@ function init(){
     
     share.insertBefore(reminder, share.firstChild);
     document.getElementById('sharesurplus').onclick = function(){
-      setShareURL("https://chrome.google.com/webstore/detail/pfphgaimeghgekhncbkfblhdhfaiaipf", true);
+      setShareURL("https://chromewebstore.google.com/detail/pfphgaimeghgekhncbkfblhdhfaiaipf", true);
     }
     document.getElementById('surplusback').onclick = function(){
       port.postMessage({action: 'notifications'})

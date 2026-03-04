@@ -113,7 +113,7 @@ port.onMessage.addListener(function(msg){
     reminder.innerHTML = '<a href="javascript:void(0)" id="surplusback"><span style="font-size:110%;font-weight:bold">&#8249; Back to Notifications</span></a> <span style="float:right"> <iframe id="plusone_button" style="margin-bottom: -3px;height:15px;width:70px;border:0" src="'+chrome.extension.getURL('plusone.html')+'"></iframe> <a href="javascript:void(0)" id="sharesurplus">Share</a> Surplus!</span>';
     share.insertBefore(reminder, share.firstChild);
     document.getElementById('sharesurplus').onclick = function(){
-      setShareURL("https://chrome.google.com/webstore/detail/pfphgaimeghgekhncbkfblhdhfaiaipf", true);
+      setShareURL("https://chromewebstore.google.com/detail/pfphgaimeghgekhncbkfblhdhfaiaipf", true);
     }
     document.getElementById('surplusback').onclick = function(){
       /*[].slice.call(
